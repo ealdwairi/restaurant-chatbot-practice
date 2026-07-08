@@ -1,0 +1,76 @@
+{
+  "restaurant": {
+    "name": "Sunset Grill",
+    "description": "Casual American grill with fresh, locally-sourced ingredients.",
+    "currency": "USD"
+  },
+  "categories": [
+    { "id": "starters", "name": "Starters" },
+    { "id": "mains", "name": "Mains" },
+    { "id": "salads", "name": "Salads" },
+    { "id": "desserts", "name": "Desserts" },
+    { "id": "drinks", "name": "Drinks" }
+  ],
+  "items": [
+    {
+      "id": "item-001",
+      "name": "Loaded Nachos",
+      "description": "Crispy tortilla chips with melted cheddar, jalapenos, salsa, and sour cream.",
+      "price": 9.50,
+      "categoryId": "starters",
+      "available": true,
+      "calories": 780,
+      "customizations": [
+        { "name": "Add guacamole", "price": 1.50 },
+        { "name": "Extra jalapenos", "price": 0.50 }
+      ]
+    },
+    {
+      "id": "item-002",
+      "name": "Classic Cheeseburger",
+      "description": "Beef patty, cheddar, lettuce, tomato, pickles, and house sauce on a brioche bun.",
+      "price": 13.00,
+      "categoryId": "mains",
+      "available": true,
+      "calories": 950,
+      "customizations": [
+        { "name": "Add bacon", "price": 2.00 },
+        { "name": "Swap fries for salad", "price": 0.00 }
+      ]
+    },
+    {
+      "id": "item-003",
+      "name": "Grilled Chicken Caesar",
+      "description": "Romaine, parmesan, croutons, and Caesar dressing topped with grilled chicken.",
+      "price": 11.50,
+      "categoryId": "salads",
+      "available": true,
+      "calories": 620,
+      "customizations": [
+        { "name": "No croutons", "price": 0.00 }
+      ]
+    },
+    {
+      "id": "item-004",
+      "name": "Molten Chocolate Cake",
+      "description": "Warm chocolate cake with a gooey center, served with vanilla ice cream.",
+      "price": 7.00,
+      "categoryId": "desserts",
+      "available": true,
+      "calories": 540,
+      "customizations": []
+    },
+    {
+      "id": "item-005",
+      "name": "Fresh Lemonade",
+      "description": "House-made lemonade, lightly sweetened.",
+      "price": 3.50,
+      "categoryId": "drinks",
+      "available": true,
+      "calories": 120,
+      "customizations": [
+        { "name": "Add mint", "price": 0.00 }
+      ]
+    }
+  ]
+}
